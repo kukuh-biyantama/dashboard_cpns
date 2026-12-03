@@ -1,0 +1,127 @@
+{
+  "waktu_pengambilan": "2026-12-03T06:43:57+00:00",
+  "jumlah_record": 21429,
+  "total_kebutuhan": 132498,
+  "ringkasan": {
+    "event": {
+      "Seleksi CASN Nasional 2026": {
+        "records": 21429,
+        "jumlah_formasi": 132498
+      }
+    },
+    "instansi": {
+      "Badan Gizi Nasional": {
+        "records": 552,
+        "jumlah_formasi": 1618
+      },
+      "Badan Intelijen Negara": {
+        "records": 202,
+        "jumlah_formasi": 300
+      },
+      "Badan Pemeriksa Keuangan": {
+        "records": 51,
+        "jumlah_formasi": 952
+      },
+      "Badan Pengawasan Keuangan dan Pembangunan": {
+        "records": 27,
+        "jumlah_formasi": 2007
+      },
+      "Badan Pusat Statistik": {
+        "records": 135,
+        "jumlah_formasi": 7285
+      },
+      "Badan Siber dan Sandi Negara": {
+        "records": 2,
+        "jumlah_formasi": 200
+      },
+      "Kejaksaan Republik Indonesia": {
+        "records": 30,
+        "jumlah_formasi": 1660
+      },
+      "Kementerian Agama": {
+        "records": 2319,
+        "jumlah_formasi": 5840
+      },
+      "Kementerian Hak Asasi Manusia": {
+        "records": 16,
+        "jumlah_formasi": 1000
+      },
+      "Kementerian Hukum": {
+        "records": 53,
+        "jumlah_formasi": 1297
+      },
+      "Kementerian Imigrasi dan Pemasyarakatan": {
+        "records": 206,
+        "jumlah_formasi": 10629
+      },
+      "Kementerian Kehutanan": {
+        "records": 3782,
+        "jumlah_formasi": 70000
+      },
+      "Kementerian Kelautan dan Perikanan": {
+        "records": 606,
+        "jumlah_formasi": 2132
+      },
+      "Kementerian Kependudukan Dan Pembangunan Keluarga/Badan Kependudukan Dan Keluarga Berencana Nasional": {
+        "records": 173,
+        "jumlah_formasi": 1049
+      },
+      "Kementerian Kesehatan": {
+        "records": 9922,
+        "jumlah_formasi": 12612
+      },
+      "Kementerian Keuangan": {
+        "records": 158,
+        "jumlah_formasi": 1915
+      },
+      "Kementerian Koperasi": {
+        "records": 274,
+        "jumlah_formasi": 986
+      },
+      "Kementerian Luar Negeri": {
+        "records": 24,
+        "jumlah_formasi": 285
+      },
+      "Kementerian Pendidikan Dasar dan Menengah": {
+        "records": 1229,
+        "jumlah_formasi": 3187
+      },
+      "Kementerian Pertanian": {
+        "records": 1013,
+        "jumlah_formasi": 2364
+      },
+      "Kepolisian Negara": {
+        "records": 633,
+        "jumlah_formasi": 750
+      },
+      "Mahkamah Agung RI": {
+        "records": 22,
+        "jumlah_formasi": 4430
+      }
+    },
+    "jenis_pengadaan": {
+      "CPNS": {
+        "records": 21429,
+        "jumlah_formasi": 132498
+      }
+    },
+    "jenis_formasi": {
+      "LULUSAN TERBAIK": {
+        "records": 115,
+        "jumlah_formasi": 336
+      },
+      "PENYANDANG DISABILITAS": {
+        "records": 421,
+        "jumlah_formasi": 995
+      },
+      "PUTRA/PUTRI PAPUA": {
+        "records": 587,
+        "jumlah_formasi": 1594
+      },
+      "UMUM": {
+        "records": 20306,
+        "jumlah_formasi": 129573
+      }
+    }
+  }
+}
