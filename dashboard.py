@@ -12,7 +12,7 @@ import streamlit as st
 DEFAULT_WORKBOOK = (
     Path(__file__).resolve().parent
     / "data"
-    / "formasi_20261203_064357_299824.xlsx"
+    / "formasi_20261212_065717_868343.xlsx"
 )
 REQUIRED_FORMATION_COLUMNS = {
     "id",

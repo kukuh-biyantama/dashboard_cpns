@@ -1,12 +1,12 @@
 {
-  "waktu_pengambilan": "2026-12-03T06:43:57+00:00",
-  "jumlah_record": 21429,
-  "total_kebutuhan": 132498,
+  "waktu_pengambilan": "2026-12-12T06:57:17+00:00",
+  "jumlah_record": 28683,
+  "total_kebutuhan": 142954,
   "ringkasan": {
     "event": {
       "Seleksi CASN Nasional 2026": {
-        "records": 21429,
-        "jumlah_formasi": 132498
+        "records": 28683,
+        "jumlah_formasi": 142954
       }
     },
     "instansi": {
@@ -86,6 +86,10 @@
         "records": 1229,
         "jumlah_formasi": 3187
       },
+      "Kementerian Pendidikan Tinggi, Sains, dan Teknologi": {
+        "records": 7254,
+        "jumlah_formasi": 10456
+      },
       "Kementerian Pertanian": {
         "records": 1013,
         "jumlah_formasi": 2364
@@ -101,26 +105,26 @@
     },
     "jenis_pengadaan": {
       "CPNS": {
-        "records": 21429,
-        "jumlah_formasi": 132498
+        "records": 28683,
+        "jumlah_formasi": 142954
       }
     },
     "jenis_formasi": {
       "LULUSAN TERBAIK": {
-        "records": 115,
-        "jumlah_formasi": 336
+        "records": 286,
+        "jumlah_formasi": 580
       },
       "PENYANDANG DISABILITAS": {
-        "records": 421,
-        "jumlah_formasi": 995
+        "records": 632,
+        "jumlah_formasi": 1219
       },
       "PUTRA/PUTRI PAPUA": {
-        "records": 587,
-        "jumlah_formasi": 1594
+        "records": 687,
+        "jumlah_formasi": 1715
       },
       "UMUM": {
-        "records": 20306,
-        "jumlah_formasi": 129573
+        "records": 27078,
+        "jumlah_formasi": 139440
       }
     }
   }
